@@ -1,0 +1,7 @@
+INFORME DE SISTEMA
+Generado el: 17/12/2026, 20:00:12 
+-------------------
+Usuario: Reyes Limones
+Host: TheBridge031
+Plataforma: win32
+Memoria Libre: 6522933248 bytes
